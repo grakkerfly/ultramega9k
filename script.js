@@ -1,7 +1,7 @@
 function configureLinks() {
     return {
         twitter: "https://x.com/ifoundthe9000",
-        pump: "https://pump.fun/"
+        pump: "https://pump.fun/coin/9Sey8vcVwx5jdjqZpmS4d2bpwbpsEri1Ha9dyHETpump"
     };
 }
 
